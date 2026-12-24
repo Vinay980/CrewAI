@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+python-dotenv
+crewai[litellm]
+ollama 
+sentence-transformers
+yt-dlp 
+youtube-transcript-api
